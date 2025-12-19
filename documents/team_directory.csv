@@ -1,0 +1,18 @@
+EmployeeName,Role,Project,Manager,Level,Rank
+Karen Miller,Director of Engineering,Corporate,None,4,Executive
+Alice Johnson,Project Manager,MonoCore,Karen Miller,3,Senior
+Bob Smith,Lead Developer,MonoCore,Karen Miller,3,Senior
+Leo Garcia,Data Science Manager,Project Chimera,Karen Miller,3,Senior
+Olivia Chen,Marketing Manager,NexusAds,Karen Miller,3,Senior
+Carol White,UX Designer,MonoCore,Alice Johnson,2,Mid-Level
+Irene Martinez,Business Analyst,MonoCore,Alice Johnson,2,Mid-Level
+Eve Davis,DevOps Engineer,MonoCore,Bob Smith,2,Mid-Level
+Frank Wilson,Data Scientist,Project Chimera,Leo Garcia,2,Mid-Level
+Nancy Green,Senior QA Engineer,NexusAds,Olivia Chen,2,Mid-Level
+Grace Lee,Backend Developer,MonoCore,Bob Smith,1,Junior
+Henry Taylor,Frontend Developer,MonoCore,Bob Smith,1,Junior
+Jack Anderson,Technical Writer,MonoCore,Alice Johnson,1,Junior
+Mike Roberts,Junior DevOps Engineer,MonoCore,Eve Davis,1,Junior
+David Brown,QA Engineer,NexusAds,Nancy Green,1,Junior
+Sophia Rodriguez,Marketing Coordinator,NexusAds,Olivia Chen,1,Junior
+Tom Harris,Junior Data Scientist,Project Chimera,Frank Wilson,1,Junior

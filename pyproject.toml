@@ -1,0 +1,67 @@
+[project]
+name = "turbo-memory-mattoh91"
+version = "0.3.0"
+description = "GraphRAG system with Plan-Execute-Verify pattern using Neo4j and Pydantic AI"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    # Agent Framework
+    "pydantic-ai>=0.0.14",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    # Observability
+    "logfire>=0.30",
+    # Document Parsing
+    "docling>=2.0",
+    # Graph Database + RAG
+    # Note: [experimental] extra needed for SimpleKGPipeline (auto method)
+    "neo4j>=5.0",
+    "neo4j-graphrag[experimental]>=1.0",
+    # Data Processing
+    "pandas>=2.0",
+    # HTTP Client (for OpenRouter)
+    "httpx>=0.25",
+    # Environment
+    "python-dotenv>=1.0",
+    # Evaluation
+    "pydantic-evals[logfire]>=0.1",
+    "ragas>=0.2",
+    # Image processing
+    "pillow>=10.0",
+    "docling-core[chunking-openai]>=2.54.0",
+    # Async compatibility
+    "nest-asyncio>=1.5.0",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+    "pytest-cov>=4.0",
+]
+original = [
+    # Dependencies for original rag.py (LangChain-based)
+    "langchain-community>=0.2",
+    "langchain-openai>=0.1",
+    "langchain-text-splitters>=0.2",
+    "langchain-core>=0.2",
+    "sentence-transformers>=2.0",
+    "faiss-cpu>=1.7",
+    "unstructured[md]>=0.18.21",
+]
+
+[tool.pytest.ini_options]
+markers = [
+    "ingestion: marks tests as ingestion tests (require sample documents)",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# Configure hatchling for src layout
+[tool.hatch.build.targets.wheel]
+packages = ["src/graphrag"]
+
+[tool.hatch.build.targets.wheel.sources]
+"src" = ""
+

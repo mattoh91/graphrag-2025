@@ -1,0 +1,9 @@
+{
+  "name": "competitor analysis.csv",
+  "type": "csv",
+  "original_path": "documents/competitor analysis.csv",
+  "chunk_count": 0,
+  "table_count": 1,
+  "image_count": 0,
+  "summary": "The dataset is a competitor analysis listing 41 companies, their primary geographic markets, and their total sales in USD. Key columns are “Company” (competitor name), “Key Market” (main region of operation such as APAC, Europe, Middle East, Africa), and “Sales (USD)” (numeric revenue values stored as strings without currency symbols, suitable for financial comparison). In the sample, sales figures cluster in the high tens of millions (about 27–29 million USD), suggesting relatively similar revenue scales among these top competitors across diverse global regions."
+}

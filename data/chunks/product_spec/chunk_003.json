@@ -1,0 +1,10 @@
+{
+  "position": 3,
+  "text": "- **Operating System** : Windows 10 or later, macOS 10.15 or later, Linux (Ubuntu 18.04+)\n- **RAM** : Minimum 8GB\n- **Storage** : Minimum 500MB free disk space",
+  "contextual_summary": "This section lists the minimum system requirements needed to install and run MonoCore on supported operating systems. It specifies the necessary OS versions, memory, and storage capacity for proper performance.",
+  "full_text": "This section lists the minimum system requirements needed to install and run MonoCore on supported operating systems. It specifies the necessary OS versions, memory, and storage capacity for proper performance.\n\n- **Operating System** : Windows 10 or later, macOS 10.15 or later, Linux (Ubuntu 18.04+)\n- **RAM** : Minimum 8GB\n- **Storage** : Minimum 500MB free disk space",
+  "section": "System Requirements",
+  "document_name": "product_spec.md",
+  "document_type": "md",
+  "page_numbers": []
+}

@@ -1,0 +1,9 @@
+{
+  "name": "team_directory.csv",
+  "type": "csv",
+  "original_path": "documents/team_directory.csv",
+  "chunk_count": 0,
+  "table_count": 1,
+  "image_count": 0,
+  "summary": "This table is a 17-row team directory listing employees, their roles, assigned projects, managers, and seniority. Key columns include `EmployeeName` (who), `Role` and `Project` (what they do and where), `Manager` (reporting line), and `Level` plus `Rank` (numeric and banded seniority, e.g., Executive, Senior). Values in the sample range from Level 3–4, with Karen Miller as a Level 4 Executive and multiple Level 3 Senior employees managing or leading specific projects like MonoCore, Project Chimera, and NexusAds."
+}

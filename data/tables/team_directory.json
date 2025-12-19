@@ -1,0 +1,39 @@
+{
+  "name": "team_directory",
+  "source_file": "team_directory.csv",
+  "row_count": 17,
+  "summary": "This table is a 17-row team directory listing employees, their roles, assigned projects, managers, and seniority. Key columns include `EmployeeName` (who), `Role` and `Project` (what they do and where), `Manager` (reporting line), and `Level` plus `Rank` (numeric and banded seniority, e.g., Executive, Senior). Values in the sample range from Level 3–4, with Karen Miller as a Level 4 Executive and multiple Level 3 Senior employees managing or leading specific projects like MonoCore, Project Chimera, and NexusAds.",
+  "columns": [
+    {
+      "name": "EmployeeName",
+      "dtype": "string",
+      "description": "Full name of the employee."
+    },
+    {
+      "name": "Role",
+      "dtype": "string",
+      "description": "Job title or primary position held by the employee."
+    },
+    {
+      "name": "Project",
+      "dtype": "string",
+      "description": "Main project or business unit the employee is assigned to."
+    },
+    {
+      "name": "Manager",
+      "dtype": "string",
+      "description": "Direct manager or supervisor responsible for the employee."
+    },
+    {
+      "name": "Level",
+      "dtype": "integer",
+      "description": "Numeric representation of the employee’s seniority or job level."
+    },
+    {
+      "name": "Rank",
+      "dtype": "string",
+      "description": "Broad seniority band or classification (e.g., Executive, Senior)."
+    }
+  ],
+  "data_json": "[{\"EmployeeName\":\"Karen Miller\",\"Role\":\"Director of Engineering\",\"Project\":\"Corporate\",\"Manager\":null,\"Level\":4,\"Rank\":\"Executive\"},{\"EmployeeName\":\"Alice Johnson\",\"Role\":\"Project Manager\",\"Project\":\"MonoCore\",\"Manager\":\"Karen Miller\",\"Level\":3,\"Rank\":\"Senior\"},{\"EmployeeName\":\"Bob Smith\",\"Role\":\"Lead Developer\",\"Project\":\"MonoCore\",\"Manager\":\"Karen Miller\",\"Level\":3,\"Rank\":\"Senior\"},{\"EmployeeName\":\"Leo Garcia\",\"Role\":\"Data Science Manager\",\"Project\":\"Project Chimera\",\"Manager\":\"Karen Miller\",\"Level\":3,\"Rank\":\"Senior\"},{\"EmployeeName\":\"Olivia Chen\",\"Role\":\"Marketing Manager\",\"Project\":\"NexusAds\",\"Manager\":\"Karen Miller\",\"Level\":3,\"Rank\":\"Senior\"},{\"EmployeeName\":\"Carol White\",\"Role\":\"UX Designer\",\"Project\":\"MonoCore\",\"Manager\":\"Alice Johnson\",\"Level\":2,\"Rank\":\"Mid-Level\"},{\"EmployeeName\":\"Irene Martinez\",\"Role\":\"Business Analyst\",\"Project\":\"MonoCore\",\"Manager\":\"Alice Johnson\",\"Level\":2,\"Rank\":\"Mid-Level\"},{\"EmployeeName\":\"Eve Davis\",\"Role\":\"DevOps Engineer\",\"Project\":\"MonoCore\",\"Manager\":\"Bob Smith\",\"Level\":2,\"Rank\":\"Mid-Level\"},{\"EmployeeName\":\"Frank Wilson\",\"Role\":\"Data Scientist\",\"Project\":\"Project Chimera\",\"Manager\":\"Leo Garcia\",\"Level\":2,\"Rank\":\"Mid-Level\"},{\"EmployeeName\":\"Nancy Green\",\"Role\":\"Senior QA Engineer\",\"Project\":\"NexusAds\",\"Manager\":\"Olivia Chen\",\"Level\":2,\"Rank\":\"Mid-Level\"},{\"EmployeeName\":\"Grace Lee\",\"Role\":\"Backend Developer\",\"Project\":\"MonoCore\",\"Manager\":\"Bob Smith\",\"Level\":1,\"Rank\":\"Junior\"},{\"EmployeeName\":\"Henry Taylor\",\"Role\":\"Frontend Developer\",\"Project\":\"MonoCore\",\"Manager\":\"Bob Smith\",\"Level\":1,\"Rank\":\"Junior\"},{\"EmployeeName\":\"Jack Anderson\",\"Role\":\"Technical Writer\",\"Project\":\"MonoCore\",\"Manager\":\"Alice Johnson\",\"Level\":1,\"Rank\":\"Junior\"},{\"EmployeeName\":\"Mike Roberts\",\"Role\":\"Junior DevOps Engineer\",\"Project\":\"MonoCore\",\"Manager\":\"Eve Davis\",\"Level\":1,\"Rank\":\"Junior\"},{\"EmployeeName\":\"David Brown\",\"Role\":\"QA Engineer\",\"Project\":\"NexusAds\",\"Manager\":\"Nancy Green\",\"Level\":1,\"Rank\":\"Junior\"},{\"EmployeeName\":\"Sophia Rodriguez\",\"Role\":\"Marketing Coordinator\",\"Project\":\"NexusAds\",\"Manager\":\"Olivia Chen\",\"Level\":1,\"Rank\":\"Junior\"},{\"EmployeeName\":\"Tom Harris\",\"Role\":\"Junior Data Scientist\",\"Project\":\"Project Chimera\",\"Manager\":\"Frank Wilson\",\"Level\":1,\"Rank\":\"Junior\"}]"
+}

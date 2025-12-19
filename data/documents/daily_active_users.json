@@ -1,0 +1,9 @@
+{
+  "name": "daily_active_users.png",
+  "type": "image",
+  "original_path": "documents/daily_active_users.png",
+  "chunk_count": 0,
+  "table_count": 0,
+  "image_count": 1,
+  "summary": "The image is a line chart showing the growth of daily active users over time. The chart has a white background with light gray horizontal gridlines and a single orange line connecting six data points, each labeled with its numeric value. The x-axis represents dates in yearly intervals from January 1, 2020, through January 1, 2025. The y-axis represents the number of daily active users, with tick marks at 3000, 4000, 5000, 6000, and 7000 users (the baseline at 0 is implied by the position of the first point near the axis). The orange line starts near the origin with a small value (50 users) in 2020 and then rises progressively, with modest growth up to 2023 and then very steep growth from 2023 to 2025. The data labels next to each point mark a clear upward trajectory: 50, 200, 580, 1030, 2800, and 6200 daily active users, indicating accelerating adoption over the five-year span.\n\nVisible text: Daily Active Users, 7000, 6000, 5000, 4000, 3000, 1/1/2020, 1/1/2021, 1/1/2022, 1/1/2023, 1/1/2024, 1/1/2025, 50, 200, 580, 1030, 2800, 6200"
+}

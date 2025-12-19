@@ -1,0 +1,24 @@
+{
+  "name": "competitor analysis",
+  "source_file": "competitor analysis.csv",
+  "row_count": 41,
+  "summary": "The dataset is a competitor analysis listing 41 companies, their primary geographic markets, and their total sales in USD. Key columns are “Company” (competitor name), “Key Market” (main region of operation such as APAC, Europe, Middle East, Africa), and “Sales (USD)” (numeric revenue values stored as strings without currency symbols, suitable for financial comparison). In the sample, sales figures cluster in the high tens of millions (about 27–29 million USD), suggesting relatively similar revenue scales among these top competitors across diverse global regions.",
+  "columns": [
+    {
+      "name": "Company",
+      "dtype": "string",
+      "description": "Name of the competing company included in the analysis."
+    },
+    {
+      "name": "Key Market",
+      "dtype": "string",
+      "description": "Primary geographic region or market where the company generates most of its business."
+    },
+    {
+      "name": "Sales (USD)",
+      "dtype": "string",
+      "description": "Total sales or revenue for the company, expressed as a numeric amount in US dollars (without currency symbols)."
+    }
+  ],
+  "data_json": "[{\"Company\":\"CircuitHive\",\"Key Market\":\"APAC\",\"Sales (USD)\":\"28,699,450\"},{\"Company\":\"NeuroFlux\",\"Key Market\":\"Europe\",\"Sales (USD)\":\"28,372,090\"},{\"Company\":\"OmniLayer\",\"Key Market\":\"Middle East\",\"Sales (USD)\":\"27,879,939\"},{\"Company\":\"HelixStream\",\"Key Market\":\"Europe\",\"Sales (USD)\":\"27,652,579\"},{\"Company\":\"VortexIQ\",\"Key Market\":\"Africa\",\"Sales (USD)\":\"27,482,308\"},{\"Company\":\"AxionSphere\",\"Key Market\":\"Africa\",\"Sales (USD)\":\"26,796,864\"},{\"Company\":\"SpectraGrid\",\"Key Market\":\"Africa\",\"Sales (USD)\":\"26,507,016\"},{\"Company\":\"MetaPulse\",\"Key Market\":\"South America\",\"Sales (USD)\":\"25,683,667\"},{\"Company\":\"NovaPulse\",\"Key Market\":\"Europe\",\"Sales (USD)\":\"25,575,427\"},{\"Company\":\"HyperLoom\",\"Key Market\":\"Middle East\",\"Sales (USD)\":\"24,758,088\"},{\"Company\":\"Voltara\",\"Key Market\":\"Middle East\",\"Sales (USD)\":\"24,658,098\"},{\"Company\":\"OrbixOS\",\"Key Market\":\"Africa\",\"Sales (USD)\":\"24,116,807\"},{\"Company\":\"CryoNet\",\"Key Market\":\"South America\",\"Sales (USD)\":\"24,024,647\"},{\"Company\":\"SpectraNode\",\"Key Market\":\"APAC\",\"Sales (USD)\":\"23,864,383\"},{\"Company\":\"NexusTech\",\"Key Market\":\"APAC\",\"Sales (USD)\":\"23,420,220\"},{\"Company\":\"CloudSpire\",\"Key Market\":\"APAC\",\"Sales (USD)\":\"23,367,834\"},{\"Company\":\"ZenithAI\",\"Key Market\":\"Central Asia\",\"Sales (USD)\":\"22,794,519\"},{\"Company\":\"NovaStack\",\"Key Market\":\"Europe\",\"Sales (USD)\":\"22,607,342\"},{\"Company\":\"StratoLink\",\"Key Market\":\"North America\",\"Sales (USD)\":\"19,970,955\"},{\"Company\":\"PixelCore\",\"Key Market\":\"North America\",\"Sales (USD)\":\"17,938,455\"},{\"Company\":\"MetaCircuit\",\"Key Market\":\"APAC\",\"Sales (USD)\":\"17,282,599\"},{\"Company\":\"CerebraX\",\"Key Market\":\"APAC\",\"Sales (USD)\":\"17,037,231\"},{\"Company\":\"ZenithLink\",\"Key Market\":\"Central Asia\",\"Sales (USD)\":\"17,016,582\"},{\"Company\":\"LuminoNet\",\"Key Market\":\"Central Asia\",\"Sales (USD)\":\"15,259,522\"},{\"Company\":\"FusionNode\",\"Key Market\":\"North America\",\"Sales (USD)\":\"13,852,748\"},{\"Company\":\"LuminaGrid\",\"Key Market\":\"Central Asia\",\"Sales (USD)\":\"13,393,048\"},{\"Company\":\"EchoFrame\",\"Key Market\":\"Africa\",\"Sales (USD)\":\"11,734,792\"},{\"Company\":\"NeuroSynth\",\"Key Market\":\"Europe\",\"Sales (USD)\":\"11,128,868\"},{\"Company\":\"CryoStack\",\"Key Market\":\"South America\",\"Sales (USD)\":\"11,016,070\"},{\"Company\":\"HelixForge\",\"Key Market\":\"Africa\",\"Sales (USD)\":\"10,715,945\"},{\"Company\":\"AxionDrive\",\"Key Market\":\"South America\",\"Sales (USD)\":\"10,378,326\"},{\"Company\":\"DataForge\",\"Key Market\":\"North America\",\"Sales (USD)\":\"9,398,755\"},{\"Company\":\"QuantumNest\",\"Key Market\":\"Central Asia\",\"Sales (USD)\":\"9,379,699\"},{\"Company\":\"Synaptix Core\",\"Key Market\":\"APAC\",\"Sales (USD)\":\"9,352,268\"},{\"Company\":\"OrbitalOS\",\"Key Market\":\"Europe\",\"Sales (USD)\":\"9,314,474\"},{\"Company\":\"OmniSynth\",\"Key Market\":\"Middle East\",\"Sales (USD)\":\"8,749,323\"},{\"Company\":\"QuantumMesh\",\"Key Market\":\"Middle East\",\"Sales (USD)\":\"7,411,098\"},{\"Company\":\"EchoNova\",\"Key Market\":\"North America\",\"Sales (USD)\":\"7,322,839\"},{\"Company\":\"StratoPulse\",\"Key Market\":\"North America\",\"Sales (USD)\":\"7,080,745\"},{\"Company\":\"FusionThread\",\"Key Market\":\"Middle East\",\"Sales (USD)\":\"6,782,792\"},{\"Company\":\"PixelMorph\",\"Key Market\":\"Central Asia\",\"Sales (USD)\":\"6,634,909\"}]"
+}

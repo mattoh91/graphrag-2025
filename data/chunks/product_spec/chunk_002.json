@@ -1,0 +1,10 @@
+{
+  "position": 2,
+  "text": "- **Programming Language** : Python, JavaScript\n- **Frameworks** : Django, React\n- **Database** : PostgreSQL, MongoDB\n- **APIs** : RESTful APIs for seamless integration with third-party services",
+  "contextual_summary": "This section lists the core technologies and integration capabilities used to build MonoCore. It outlines the programming languages, frameworks, databases, and API style that underpin the platform’s technical architecture.",
+  "full_text": "This section lists the core technologies and integration capabilities used to build MonoCore. It outlines the programming languages, frameworks, databases, and API style that underpin the platform’s technical architecture.\n\n- **Programming Language** : Python, JavaScript\n- **Frameworks** : Django, React\n- **Database** : PostgreSQL, MongoDB\n- **APIs** : RESTful APIs for seamless integration with third-party services",
+  "section": "Technical Specifications",
+  "document_name": "product_spec.md",
+  "document_type": "md",
+  "page_numbers": []
+}
